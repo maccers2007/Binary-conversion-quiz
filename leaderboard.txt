@@ -1,0 +1,5 @@
+Archie,5
+archie,4
+amc,5
+Spencer,2
+Nathan,3
